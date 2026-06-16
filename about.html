@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — NexaStudio</title>
+  <meta name="description" content="Learn about NexaStudio's story, our passionate team, our core values, and the mission driving everything we create." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="about.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" id="nav-logo-about">Nexa<span>Studio</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html"   id="nav-home">Home</a></li>
+        <li><a href="about.html"   id="nav-about"    class="active">About</a></li>
+        <li><a href="contact.html" id="nav-contact">Contact</a></li>
+        <li><a href="contact.html" class="nav-cta"  id="nav-cta-about">Get Started ↗</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu" role="navigation" aria-label="Mobile navigation">
+    <a href="index.html"   id="mobile-home">🏠 Home</a>
+    <a href="about.html"   id="mobile-about"    class="active">👥 About</a>
+    <a href="contact.html" id="mobile-contact">✉️ Contact</a>
+    <a href="contact.html" class="nav-cta" id="mobile-cta">Get Started ↗</a>
+  </div>
+
+  <div class="page-wrapper">
+
+    <!-- ==================== PAGE HERO ==================== -->
+    <section class="page-hero" id="about-hero">
+      <div class="section-tag">👥 Our Story</div>
+      <h1 class="section-title fade-up">
+        We're a Team of<br/>
+        <span class="highlight">Passionate Builders</span>
+      </h1>
+      <p class="section-desc fade-up" style="margin:1rem auto 0">
+        Founded in 2019, NexaStudio was born from the belief that great design and great code 
+        should always go hand-in-hand. Today we're a 30-person studio helping ambitious companies 
+        build their digital future.
+      </p>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ==================== MISSION / VALUES ==================== -->
+    <section class="section" id="mission" aria-labelledby="mission-title">
+      <div class="mission-layout">
+        <div class="mission-text fade-up">
+          <div class="section-tag">🎯 Our Mission</div>
+          <h2 class="section-title" id="mission-title">
+            Empowering Ideas with<br/><span class="highlight">Purposeful Design</span>
+          </h2>
+          <p class="section-desc">
+            We exist to bridge the gap between ambitious vision and polished execution. 
+            Every pixel, every line of code — crafted with intention.
+          </p>
+          <p class="section-desc" style="margin-top:1rem">
+            We partner with startups, scale-ups, and established enterprises alike, 
+            becoming an extension of your team rather than just a vendor.
+          </p>
+          <div class="mission-actions" style="margin-top:2rem">
+            <a href="contact.html" class="btn btn-primary" id="mission-cta">Work With Us</a>
+          </div>
+        </div>
+
+        <div class="values-grid fade-up" style="--delay:.1s">
+          <div class="value-card" id="value-quality">
+            <div class="value-icon">💎</div>
+            <h3>Quality First</h3>
+            <p>We never ship anything we wouldn't be proud to sign our name on.</p>
+          </div>
+          <div class="value-card" id="value-speed">
+            <div class="value-icon">⚡</div>
+            <h3>Move Fast</h3>
+            <p>Rapid iteration without sacrificing craftsmanship or attention to detail.</p>
+          </div>
+          <div class="value-card" id="value-transparent">
+            <div class="value-icon">🔍</div>
+            <h3>Full Transparency</h3>
+            <p>No surprises. You'll always know what we're building and why.</p>
+          </div>
+          <div class="value-card" id="value-impact">
+            <div class="value-icon">🚀</div>
+            <h3>Measure Impact</h3>
+            <p>We tie every decision to your real business goals and metrics.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ==================== STATS ==================== -->
+    <section class="about-stats-section" id="about-stats" aria-label="Company statistics">
+      <div class="about-stats-inner">
+        <div class="about-stat fade-up" id="stat-projects">
+          <div class="about-stat-num" data-target="200">0</div>
+          <div class="about-stat-label">Projects Delivered</div>
+        </div>
+        <div class="about-stat fade-up" style="--delay:.1s" id="stat-clients">
+          <div class="about-stat-num" data-target="150">0</div>
+          <div class="about-stat-label">Happy Clients</div>
+        </div>
+        <div class="about-stat fade-up" style="--delay:.2s" id="stat-team">
+          <div class="about-stat-num" data-target="30">0</div>
+          <div class="about-stat-label">Team Members</div>
+        </div>
+        <div class="about-stat fade-up" style="--delay:.3s" id="stat-awards">
+          <div class="about-stat-num" data-target="12">0</div>
+          <div class="about-stat-label">Industry Awards</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ==================== TEAM ==================== -->
+    <section class="section" id="team" aria-labelledby="team-title">
+      <div class="section-header center fade-up">
+        <div class="section-tag">🧑‍💻 The Team</div>
+        <h2 class="section-title" id="team-title">Meet the <span class="highlight">Minds Behind</span> the Work</h2>
+        <p class="section-desc">A diverse team of designers, developers, and strategists united by a shared obsession: excellence.</p>
+      </div>
+
+      <div class="team-grid">
+
+        <article class="team-card fade-up" style="--delay:.0s" id="team-anika">
+          <div class="team-avatar" style="--grad: linear-gradient(135deg, #6c63ff, #a855f7)">AK</div>
+          <div class="team-info">
+            <h3>Anika Kapoor</h3>
+            <span class="team-role">Founder & CEO</span>
+            <p>Serial entrepreneur with 12+ years scaling digital products. Ex-Google, ex-Stripe.</p>
+            <div class="team-social">
+              <a href="#" id="anika-linkedin" aria-label="Anika LinkedIn">💼</a>
+              <a href="#" id="anika-twitter"  aria-label="Anika Twitter">🐦</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="team-card fade-up" style="--delay:.08s" id="team-dev">
+          <div class="team-avatar" style="--grad: linear-gradient(135deg, #10b981, #06b6d4)">DC</div>
+          <div class="team-info">
+            <h3>Dev Chandra</h3>
+            <span class="team-role">CTO & Lead Engineer</span>
+            <p>Full-stack wizard obsessed with performance. Built systems serving 10M+ daily users.</p>
+            <div class="team-social">
+              <a href="#" id="dev-linkedin" aria-label="Dev LinkedIn">💼</a>
+              <a href="#" id="dev-github"   aria-label="Dev GitHub">🐙</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="team-card fade-up" style="--delay:.16s" id="team-sara">
+          <div class="team-avatar" style="--grad: linear-gradient(135deg, #f59e0b, #ef4444)">SR</div>
+          <div class="team-info">
+            <h3>Sara Rodriguez</h3>
+            <span class="team-role">Head of Design</span>
+            <p>Award-winning UX designer. Crafts interfaces that are as intuitive as they are beautiful.</p>
+            <div class="team-social">
+              <a href="#" id="sara-linkedin"  aria-label="Sara LinkedIn">💼</a>
+              <a href="#" id="sara-dribbble"  aria-label="Sara Dribbble">🏀</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="team-card fade-up" style="--delay:.24s" id="team-marcus">
+          <div class="team-avatar" style="--grad: linear-gradient(135deg, #a855f7, #ec4899)">ML</div>
+          <div class="team-info">
+            <h3>Marcus Lee</h3>
+            <span class="team-role">Growth & Strategy Lead</span>
+            <p>Data-driven growth hacker who has scaled 20+ startups from zero to Series B.</p>
+            <div class="team-social">
+              <a href="#" id="marcus-linkedin" aria-label="Marcus LinkedIn">💼</a>
+              <a href="#" id="marcus-twitter"  aria-label="Marcus Twitter">🐦</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ==================== TIMELINE ==================== -->
+    <section class="section" id="timeline" aria-labelledby="timeline-title">
+      <div class="section-header center fade-up">
+        <div class="section-tag">📅 Our Journey</div>
+        <h2 class="section-title" id="timeline-title">Milestones That<br/><span class="highlight">Shaped Us</span></h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item left fade-up" id="milestone-2019">
+          <div class="tl-card">
+            <div class="tl-year">2019</div>
+            <h3>Founded in Mumbai</h3>
+            <p>Anika and Dev started NexaStudio from a co-working space with 3 laptops and a big dream.</p>
+          </div>
+        </div>
+        <div class="timeline-item right fade-up" id="milestone-2020">
+          <div class="tl-card">
+            <div class="tl-year">2020</div>
+            <h3>First 50 Clients</h3>
+            <p>Survived the pandemic by pivoting to full-digital delivery. Grew 3× that year.</p>
+          </div>
+        </div>
+        <div class="timeline-item left fade-up" id="milestone-2022">
+          <div class="tl-card">
+            <div class="tl-year">2022</div>
+            <h3>Expanded to 30-person Team</h3>
+            <p>Opened offices in Bangalore and Singapore. Crossed 100 successful project deliveries.</p>
+          </div>
+        </div>
+        <div class="timeline-item right fade-up" id="milestone-2024">
+          <div class="tl-card">
+            <div class="tl-year">2024</div>
+            <h3>Award-Winning Studio</h3>
+            <p>Named India's Top Digital Agency by TechRadar. Launched our proprietary design system.</p>
+          </div>
+        </div>
+        <div class="timeline-item left fade-up" id="milestone-2025">
+          <div class="tl-card">
+            <div class="tl-year">2025</div>
+            <h3>Global Expansion</h3>
+            <p>Now serving clients across 25+ countries with a 200+ project portfolio.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ==================== CTA ==================== -->
+    <section class="cta-about" id="about-cta" aria-label="Call to action">
+      <div class="cta-about-inner fade-up">
+        <h2 class="section-title">Want to Join the<br/><span class="highlight">NexaStudio Family?</span></h2>
+        <p class="section-desc" style="margin: 1rem auto 2rem">
+          Whether you're a potential client or a talented individual looking to join our crew — we'd love to connect.
+        </p>
+        <div class="cta-actions" style="justify-content:center">
+          <a href="contact.html" class="btn btn-primary btn-lg" id="about-cta-contact">Let's Talk</a>
+          <a href="index.html"   class="btn btn-outline btn-lg" id="about-cta-home">View Our Work</a>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- end .page-wrapper -->
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo">Nexa<span>Studio</span></div>
+        <p>Award-winning digital studio building tomorrow's web experiences. Based globally, working everywhere.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html"   id="footer-home">Home</a></li>
+          <li><a href="about.html"   id="footer-about">About</a></li>
+          <li><a href="contact.html" id="footer-contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#mission"  id="footer-mission">Mission</a></li>
+          <li><a href="#team"     id="footer-team">Our Team</a></li>
+          <li><a href="#timeline" id="footer-timeline">Our Story</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 NexaStudio. All rights reserved.</span>
+      <div class="social-links" aria-label="Social media links">
+        <a href="#" id="social-twitter"  aria-label="Twitter">🐦</a>
+        <a href="#" id="social-linkedin" aria-label="LinkedIn">💼</a>
+        <a href="#" id="social-github"   aria-label="GitHub">🐙</a>
+        <a href="#" id="social-dribbble" aria-label="Dribbble">🏀</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="about.js"></script>
+</body>
+</html>

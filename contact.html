@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — NexaStudio</title>
+  <meta name="description" content="Get in touch with NexaStudio. Tell us about your project and we'll get back to you within 24 hours." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="contact.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" id="nav-logo-contact">Nexa<span>Studio</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html"   id="nav-home">Home</a></li>
+        <li><a href="about.html"   id="nav-about">About</a></li>
+        <li><a href="contact.html" id="nav-contact" class="active">Contact</a></li>
+        <li><a href="contact.html" class="nav-cta"  id="nav-cta-contact">Get Started ↗</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu" role="navigation" aria-label="Mobile navigation">
+    <a href="index.html"   id="mobile-home">🏠 Home</a>
+    <a href="about.html"   id="mobile-about">👥 About</a>
+    <a href="contact.html" id="mobile-contact" class="active">✉️ Contact</a>
+    <a href="contact.html" class="nav-cta" id="mobile-cta">Get Started ↗</a>
+  </div>
+
+  <div class="page-wrapper">
+
+    <!-- ==================== PAGE HERO ==================== -->
+    <section class="page-hero" id="contact-hero">
+      <div class="section-tag">✉️ Let's Connect</div>
+      <h1 class="section-title fade-up">
+        Start Your Next<br/><span class="highlight">Great Project</span>
+      </h1>
+      <p class="section-desc fade-up" style="margin:1rem auto 0">
+        Have an idea? A project in mind? Or just want to say hello? 
+        Fill in the form below and we'll get back to you within 24 hours.
+      </p>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ==================== CONTACT LAYOUT ==================== -->
+    <section class="section contact-layout" id="contact-section" aria-labelledby="contact-form-title">
+
+      <!-- Left: Info cards -->
+      <aside class="contact-info" id="contact-info" aria-label="Contact information">
+        <div class="info-block fade-up" id="info-email">
+          <div class="info-icon">📧</div>
+          <div>
+            <h3>Email Us</h3>
+            <p>For project enquiries and partnerships</p>
+            <a href="mailto:hello@nexastudio.io" id="email-link">hello@nexastudio.io</a>
+          </div>
+        </div>
+
+        <div class="info-block fade-up" style="--delay:.08s" id="info-phone">
+          <div class="info-icon">📞</div>
+          <div>
+            <h3>Call Us</h3>
+            <p>Mon–Fri, 9am–6pm IST</p>
+            <a href="tel:+911234567890" id="phone-link">+91 12345 67890</a>
+          </div>
+        </div>
+
+        <div class="info-block fade-up" style="--delay:.16s" id="info-location">
+          <div class="info-icon">📍</div>
+          <div>
+            <h3>Our Office</h3>
+            <p>WeWork Bandra Kurla Complex<br/>Mumbai, Maharashtra 400051</p>
+          </div>
+        </div>
+
+        <div class="info-block fade-up" style="--delay:.24s" id="info-hours">
+          <div class="info-icon">🕐</div>
+          <div>
+            <h3>Working Hours</h3>
+            <p>Monday – Friday: 9:00 AM – 6:00 PM<br/>Saturday: 10:00 AM – 2:00 PM</p>
+          </div>
+        </div>
+
+        <!-- Social proof -->
+        <div class="contact-social-proof fade-up" style="--delay:.32s">
+          <div class="proof-row">
+            <div class="av av1" style="font-size:0.65rem">JD</div>
+            <div class="av av2" style="font-size:0.65rem">SK</div>
+            <div class="av av3" style="font-size:0.65rem">AM</div>
+            <span>+197 happy clients</span>
+          </div>
+          <p>Join the growing list of companies that trust NexaStudio.</p>
+        </div>
+      </aside>
+
+      <!-- Right: Contact form -->
+      <div class="contact-form-wrap fade-up" style="--delay:.05s">
+        <h2 class="section-title" id="contact-form-title" style="font-size:1.6rem; margin-bottom:0.25rem">Send Us a Message</h2>
+        <p style="font-size:0.9rem; color:var(--text-muted); margin-bottom:2rem">* All fields marked with an asterisk are required.</p>
+
+        <form id="contactForm" name="contactForm" novalidate>
+
+          <!-- Name + Email row -->
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name <span class="req" aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                class="form-control"
+                placeholder="e.g. Anika Kapoor"
+                required
+                minlength="2"
+                autocomplete="name"
+                aria-errormessage="name-error"
+                aria-required="true"
+              />
+              <div class="field-error" id="name-error" role="alert" aria-live="polite">
+                <span aria-hidden="true">⚠️</span> Please enter your full name.
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address <span class="req" aria-hidden="true">*</span></label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form-control"
+                placeholder="you@example.com"
+                required
+                autocomplete="email"
+                aria-errormessage="email-error"
+                aria-required="true"
+              />
+              <div class="field-error" id="email-error" role="alert" aria-live="polite">
+                <span aria-hidden="true">⚠️</span> Please enter a valid email address.
+              </div>
+            </div>
+          </div>
+
+          <!-- Phone + Subject row -->
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Phone Number <span class="optional">(optional)</span></label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                class="form-control"
+                placeholder="+91 98765 43210"
+                autocomplete="tel"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject <span class="req" aria-hidden="true">*</span></label>
+              <select id="subject" name="subject" class="form-control" required aria-required="true" aria-errormessage="subject-error">
+                <option value="" disabled selected>Select a topic…</option>
+                <option value="web-design">UI / UX Design</option>
+                <option value="development">Web Development</option>
+                <option value="mobile">Mobile App</option>
+                <option value="branding">Brand Strategy</option>
+                <option value="seo">SEO & Growth</option>
+                <option value="other">Other / General</option>
+              </select>
+              <div class="field-error" id="subject-error" role="alert" aria-live="polite">
+                <span aria-hidden="true">⚠️</span> Please select a subject.
+              </div>
+            </div>
+          </div>
+
+          <!-- Budget -->
+          <div class="form-group budget-group">
+            <label id="budget-label">Estimated Budget</label>
+            <div class="budget-options" role="group" aria-labelledby="budget-label">
+              <label class="budget-chip">
+                <input type="radio" name="budget" value="under-5k" id="budget-under5k"/>
+                <span>Under ₹5L</span>
+              </label>
+              <label class="budget-chip">
+                <input type="radio" name="budget" value="5k-15k" id="budget-5k15k"/>
+                <span>₹5L – ₹15L</span>
+              </label>
+              <label class="budget-chip">
+                <input type="radio" name="budget" value="15k-50k" id="budget-15k50k"/>
+                <span>₹15L – ₹50L</span>
+              </label>
+              <label class="budget-chip">
+                <input type="radio" name="budget" value="50k-plus" id="budget-50kplus"/>
+                <span>₹50L+</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Message -->
+          <div class="form-group">
+            <label for="message">Your Message <span class="req" aria-hidden="true">*</span></label>
+            <textarea
+              id="message"
+              name="message"
+              class="form-control"
+              rows="5"
+              placeholder="Tell us about your project, goals, and timeline…"
+              required
+              minlength="10"
+              aria-errormessage="message-error"
+              aria-required="true"
+            ></textarea>
+            <div class="field-error" id="message-error" role="alert" aria-live="polite">
+              <span aria-hidden="true">⚠️</span> Please write a message (at least 10 characters).
+            </div>
+            <div class="char-count" id="char-count" aria-live="polite" aria-atomic="true">0 / 500</div>
+          </div>
+
+          <!-- Checkbox -->
+          <div class="form-group checkbox-group">
+            <label class="checkbox-label" for="privacy">
+              <input type="checkbox" id="privacy" name="privacy" required aria-required="true" aria-errormessage="privacy-error"/>
+              <span class="checkbox-box"></span>
+              <span>I agree to the <a href="#" id="privacy-link">Privacy Policy</a> and consent to being contacted about my enquiry. <span class="req" aria-hidden="true">*</span></span>
+            </label>
+            <div class="field-error" id="privacy-error" role="alert" aria-live="polite">
+              <span aria-hidden="true">⚠️</span> You must agree to continue.
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg btn-submit" id="submit-btn">
+            <span class="btn-text">Send Message</span>
+            <span class="btn-icon" aria-hidden="true">✉️</span>
+            <span class="btn-spinner" aria-hidden="true" style="display:none">⏳</span>
+          </button>
+
+        </form>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ==================== MAP PLACEHOLDER ==================== -->
+    <section class="map-section" id="map-section" aria-label="Office location map">
+      <div class="map-card">
+        <div class="map-placeholder">
+          <div class="map-pin">📍</div>
+          <div class="map-text">
+            <h3>NexaStudio HQ</h3>
+            <p>WeWork BKC, Mumbai, Maharashtra</p>
+          </div>
+          <div class="map-grid"></div>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- end .page-wrapper -->
+
+  <!-- Toast container -->
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo">Nexa<span>Studio</span></div>
+        <p>Award-winning digital studio building tomorrow's web experiences. Based globally, working everywhere.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html"   id="footer-home">Home</a></li>
+          <li><a href="about.html"   id="footer-about">About</a></li>
+          <li><a href="contact.html" id="footer-contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:hello@nexastudio.io" id="footer-email">hello@nexastudio.io</a></li>
+          <li><a href="tel:+911234567890"           id="footer-phone">+91 12345 67890</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 NexaStudio. All rights reserved.</span>
+      <div class="social-links" aria-label="Social media links">
+        <a href="#" id="social-twitter"  aria-label="Twitter">🐦</a>
+        <a href="#" id="social-linkedin" aria-label="LinkedIn">💼</a>
+        <a href="#" id="social-github"   aria-label="GitHub">🐙</a>
+        <a href="#" id="social-dribbble" aria-label="Dribbble">🏀</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="contact.js"></script>
+</body>
+</html>

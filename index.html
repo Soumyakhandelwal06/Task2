@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexaStudio — Modern Digital Agency</title>
+  <meta name="description" content="NexaStudio is a cutting-edge digital agency specialising in web design, development, and brand strategy that helps startups and enterprises grow online." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="home.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" id="nav-logo-home">Nexa<span>Studio</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html"   id="nav-home"    class="active">Home</a></li>
+        <li><a href="about.html"   id="nav-about">About</a></li>
+        <li><a href="contact.html" id="nav-contact">Contact</a></li>
+        <li><a href="contact.html" class="nav-cta"  id="nav-cta-home">Get Started ↗</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu" role="navigation" aria-label="Mobile navigation">
+    <a href="index.html"   id="mobile-home"    class="active">🏠 Home</a>
+    <a href="about.html"   id="mobile-about">👥 About</a>
+    <a href="contact.html" id="mobile-contact">✉️ Contact</a>
+    <a href="contact.html" class="nav-cta"  id="mobile-cta">Get Started ↗</a>
+  </div>
+
+  <div class="page-wrapper">
+
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" id="hero">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <div class="hero-badge fade-up" style="--delay:0s">
+            <span class="badge-dot"></span> Trusted by 200+ companies worldwide
+          </div>
+          <h1 class="hero-title fade-up" style="--delay:.08s">
+            We Build Digital<br/>
+            <span class="gradient-text">Experiences</span><br/>
+            That Convert
+          </h1>
+          <p class="hero-desc fade-up" style="--delay:.16s">
+            NexaStudio crafts high-performance websites, apps, and brand identities 
+            that captivate audiences and drive real business growth.
+          </p>
+          <div class="hero-actions fade-up" style="--delay:.24s">
+            <a href="contact.html" class="btn btn-primary btn-lg" id="hero-cta-primary">Start a Project</a>
+            <a href="about.html"   class="btn btn-outline btn-lg" id="hero-cta-secondary">Learn About Us</a>
+          </div>
+          <div class="hero-stats fade-up" style="--delay:.32s">
+            <div class="stat">
+              <strong>200+</strong>
+              <span>Projects Delivered</span>
+            </div>
+            <div class="stat-sep"></div>
+            <div class="stat">
+              <strong>98%</strong>
+              <span>Client Satisfaction</span>
+            </div>
+            <div class="stat-sep"></div>
+            <div class="stat">
+              <strong>5★</strong>
+              <span>Average Rating</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual fade-up" style="--delay:.2s">
+          <div class="visual-card main-card">
+            <div class="vc-header">
+              <div class="vc-dots"><span></span><span></span><span></span></div>
+              <span class="vc-title">dashboard.tsx</span>
+            </div>
+            <div class="vc-code">
+              <div class="code-line"><span class="kw">const</span> <span class="fn">App</span> = () =&gt; {</div>
+              <div class="code-line indent"><span class="kw">return</span> (</div>
+              <div class="code-line indent2">&lt;<span class="tag">Dashboard</span></div>
+              <div class="code-line indent3"><span class="attr">theme</span>=<span class="str">"dark"</span></div>
+              <div class="code-line indent3"><span class="attr">animated</span>={<span class="kw">true</span>}</div>
+              <div class="code-line indent2">/&gt;</div>
+              <div class="code-line indent">)</div>
+              <div class="code-line">}</div>
+            </div>
+          </div>
+
+          <div class="visual-card stat-card floating">
+            <div class="mini-label">Conversion Rate</div>
+            <div class="mini-value">+42.8%</div>
+            <div class="mini-bar">
+              <div class="mini-bar-fill"></div>
+            </div>
+          </div>
+
+          <div class="visual-card users-card floating-slow">
+            <div class="mini-label">Active Users</div>
+            <div class="users-row">
+              <div class="avatar-stack">
+                <div class="av av1">JD</div>
+                <div class="av av2">SK</div>
+                <div class="av av3">AM</div>
+                <div class="av more">+9k</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero background orbs -->
+      <div class="hero-orb orb1"></div>
+      <div class="hero-orb orb2"></div>
+      <div class="hero-orb orb3"></div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ==================== TRUSTED BY ==================== -->
+    <section class="trusted" aria-label="Trusted by companies">
+      <div class="trusted-inner">
+        <p class="trusted-label">Trusted by leading companies</p>
+        <div class="trusted-logos">
+          <div class="logo-item">◈ Vercel</div>
+          <div class="logo-item">◉ Stripe</div>
+          <div class="logo-item">◆ Notion</div>
+          <div class="logo-item">◇ Linear</div>
+          <div class="logo-item">◈ Figma</div>
+          <div class="logo-item">◉ Loom</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ==================== SERVICES ==================== -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="section-header center fade-up">
+        <div class="section-tag">⚡ Our Services</div>
+        <h2 class="section-title" id="services-title">
+          Everything You Need to<br/><span class="highlight">Dominate Online</span>
+        </h2>
+        <p class="section-desc">
+          From pixel-perfect designs to blazing-fast performance — we cover every 
+          angle of your digital presence.
+        </p>
+      </div>
+
+      <div class="services-grid">
+
+        <article class="card service-card fade-up" style="--delay:.0s" id="service-web-design">
+          <div class="icon-box">🎨</div>
+          <h3>UI / UX Design</h3>
+          <p>Stunning interfaces crafted with intent — every pixel serves a purpose. We design experiences users love and remember.</p>
+          <div class="card-footer">
+            <span class="badge badge-primary">Figma</span>
+            <span class="badge badge-primary">Prototyping</span>
+          </div>
+        </article>
+
+        <article class="card service-card fade-up" style="--delay:.08s" id="service-development">
+          <div class="icon-box">💻</div>
+          <h3>Web Development</h3>
+          <p>High-performance websites and web apps built with modern technologies. Fast, accessible, and built to scale.</p>
+          <div class="card-footer">
+            <span class="badge badge-success">React</span>
+            <span class="badge badge-success">Next.js</span>
+          </div>
+        </article>
+
+        <article class="card service-card fade-up" style="--delay:.16s" id="service-branding">
+          <div class="icon-box">✦</div>
+          <h3>Brand Strategy</h3>
+          <p>Build a brand that resonates. From identity systems to messaging frameworks, we help you own your market position.</p>
+          <div class="card-footer">
+            <span class="badge badge-accent">Identity</span>
+            <span class="badge badge-accent">Strategy</span>
+          </div>
+        </article>
+
+        <article class="card service-card fade-up" style="--delay:.0s" id="service-seo">
+          <div class="icon-box">📈</div>
+          <h3>SEO & Growth</h3>
+          <p>Rank higher, grow faster. Data-driven SEO strategies that compound over time and turn organic traffic into revenue.</p>
+          <div class="card-footer">
+            <span class="badge badge-primary">Analytics</span>
+            <span class="badge badge-primary">Content</span>
+          </div>
+        </article>
+
+        <article class="card service-card fade-up" style="--delay:.08s" id="service-mobile">
+          <div class="icon-box">📱</div>
+          <h3>Mobile Apps</h3>
+          <p>Cross-platform apps that feel native. We ship polished iOS and Android experiences using React Native and Flutter.</p>
+          <div class="card-footer">
+            <span class="badge badge-success">iOS</span>
+            <span class="badge badge-success">Android</span>
+          </div>
+        </article>
+
+        <article class="card service-card fade-up" style="--delay:.16s" id="service-support">
+          <div class="icon-box">🛡️</div>
+          <h3>Maintenance & Support</h3>
+          <p>We don't disappear after launch. Ongoing maintenance, updates, and 24/7 monitoring to keep your site bulletproof.</p>
+          <div class="card-footer">
+            <span class="badge badge-accent">24/7</span>
+            <span class="badge badge-accent">SLA</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ==================== PROCESS ==================== -->
+    <section class="section" id="process" aria-labelledby="process-title">
+      <div class="section-header center fade-up">
+        <div class="section-tag">🔄 How We Work</div>
+        <h2 class="section-title" id="process-title">Our <span class="highlight">4-Step Process</span></h2>
+        <p class="section-desc">A streamlined, transparent workflow that delivers outstanding results on time, every time.</p>
+      </div>
+
+      <div class="process-timeline">
+        <div class="process-step fade-up" style="--delay:.0s" id="step-discover">
+          <div class="step-num">01</div>
+          <div class="step-body">
+            <h3>Discover</h3>
+            <p>Deep-dive into your goals, audience, and market. We research before we design.</p>
+          </div>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step fade-up" style="--delay:.1s" id="step-design">
+          <div class="step-num">02</div>
+          <div class="step-body">
+            <h3>Design</h3>
+            <p>Wireframes, prototypes, and pixel-perfect mockups. You'll see it before we build it.</p>
+          </div>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step fade-up" style="--delay:.2s" id="step-build">
+          <div class="step-num">03</div>
+          <div class="step-body">
+            <h3>Build</h3>
+            <p>Clean, performant code with continuous delivery. You track every commit.</p>
+          </div>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step fade-up" style="--delay:.3s" id="step-launch">
+          <div class="step-num">04</div>
+          <div class="step-body">
+            <h3>Launch</h3>
+            <p>Rigorous QA, smooth deployment, and ongoing support so you scale with confidence.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ==================== TESTIMONIALS ==================== -->
+    <section class="section" id="testimonials" aria-labelledby="testimonials-title">
+      <div class="section-header center fade-up">
+        <div class="section-tag">💬 Testimonials</div>
+        <h2 class="section-title" id="testimonials-title">What Our <span class="highlight">Clients Say</span></h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <blockquote class="card testimonial-card fade-up" style="--delay:.0s" id="testimonial-1">
+          <div class="stars">★★★★★</div>
+          <p>"NexaStudio completely transformed our online presence. Traffic doubled within 3 months and conversions went through the roof."</p>
+          <footer class="testimonial-author">
+            <div class="ta-avatar">AK</div>
+            <div>
+              <strong>Arjun Kapoor</strong>
+              <span>CEO, GrowthHive</span>
+            </div>
+          </footer>
+        </blockquote>
+
+        <blockquote class="card testimonial-card fade-up" style="--delay:.1s" id="testimonial-2">
+          <div class="stars">★★★★★</div>
+          <p>"The team's attention to detail is unmatched. They delivered a product that exceeded every expectation we had going in."</p>
+          <footer class="testimonial-author">
+            <div class="ta-avatar">SR</div>
+            <div>
+              <strong>Sara Rodriguez</strong>
+              <span>Founder, Bloom Creative</span>
+            </div>
+          </footer>
+        </blockquote>
+
+        <blockquote class="card testimonial-card fade-up" style="--delay:.2s" id="testimonial-3">
+          <div class="stars">★★★★★</div>
+          <p>"Fast, professional, and genuinely invested in our success. Working with NexaStudio felt like having an in-house team."</p>
+          <footer class="testimonial-author">
+            <div class="ta-avatar">ML</div>
+            <div>
+              <strong>Marcus Lee</strong>
+              <span>CTO, Pathfinder AI</span>
+            </div>
+          </footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ==================== CTA BANNER ==================== -->
+    <section class="cta-section" id="cta-banner" aria-label="Call to action">
+      <div class="cta-inner fade-up">
+        <div class="cta-badge">🚀 Ready to build?</div>
+        <h2 class="section-title">Let's Create Something<br/><span class="highlight">Extraordinary</span></h2>
+        <p class="section-desc">Tell us about your project. The first consultation is on us.</p>
+        <div class="cta-actions">
+          <a href="contact.html" class="btn btn-primary btn-lg" id="cta-start">Start Your Project</a>
+          <a href="about.html"   class="btn btn-outline btn-lg" id="cta-learn">Meet the Team</a>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- end .page-wrapper -->
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo">Nexa<span>Studio</span></div>
+        <p>Award-winning digital studio building tomorrow's web experiences. Based globally, working everywhere.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html"   id="footer-home">Home</a></li>
+          <li><a href="about.html"   id="footer-about">About</a></li>
+          <li><a href="contact.html" id="footer-contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services" id="footer-design">UI/UX Design</a></li>
+          <li><a href="#services" id="footer-dev">Web Development</a></li>
+          <li><a href="#services" id="footer-brand">Brand Strategy</a></li>
+          <li><a href="#services" id="footer-seo">SEO & Growth</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 NexaStudio. All rights reserved.</span>
+      <div class="social-links" aria-label="Social media links">
+        <a href="#" id="social-twitter"  aria-label="Twitter">🐦</a>
+        <a href="#" id="social-linkedin" aria-label="LinkedIn">💼</a>
+        <a href="#" id="social-github"   aria-label="GitHub">🐙</a>
+        <a href="#" id="social-dribbble" aria-label="Dribbble">🏀</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
